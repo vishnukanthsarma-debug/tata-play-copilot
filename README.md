@@ -1,4 +1,6 @@
-# ## Part A: Data cleaning and SQL
+# tata-play-copilot
+
+## Part A: Data cleaning and SQL
 
 ### Audit of the raw data
 - subscribers.csv: 2,415 rows, 17 columns. recharges.csv: 13,055 rows, 6 columns.
@@ -27,5 +29,5 @@
 - Q4: subscriber TP00010 has a running total of INR 2,490 over 5 recharges.
 
 ### How to run
-    python generate_data.py
-    python src/part_a_clean.pytata-play-copilot
+  python generate_data.py
+  python src/part_a_clean.py
