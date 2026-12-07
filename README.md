@@ -26,8 +26,11 @@
 - Total successful recharge amount: INR 6,457,573.
 - Q1: Premium earns the most revenue, INR 1,471,199 from 339 subscribers.
 - Q2: 76 subscribers never had a successful recharge, 68 of them with tenure 0.
+  Q3: ranking subscribers by total successful recharge within each city gives many ties at the top. Bengaluru has 10 subscribers tied at rank 1 (INR 6,876 each). RANK and DENSE_RANK give them all 1, while ROW_NUMBER numbers them 1 to 10 using subscriber_id as the tie-breaker.
 - Q4: subscriber TP00010 has a running total of INR 2,490 over 5 recharges.
 
 ### How to run
-  python generate_data.py
-  python src/part_a_clean.py
+
+
+python generate_data.py
+python src/part_a_clean.py
